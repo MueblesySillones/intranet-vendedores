@@ -108,32 +108,6 @@ window.MODULES = [
           "html": "<div class=\"db\" data-bi=\"0\"><figure class=\"m-video vert tam-md\" data-med=\"1\" style=\"--arw:576;--arh:1024\"><div class=\"v-box\"><video src=\"assets/_modulos/cartelera_c2oo.mp4\" controls preload=\"metadata\" playsinline poster=\"assets/_modulos/cartelera_f1th.jpg\"></video></div></figure></div><div class=\"db\" data-bi=\"1\"><figure class=\"m-video vert tam-md\" data-med=\"1\" style=\"--arw:720;--arh:1280\"><div class=\"v-box\"><video src=\"assets/_modulos/sofa_cama_milo_2_rmhg.mp4\" controls preload=\"metadata\" playsinline poster=\"assets/_modulos/sofa_cama_milo_video_4rps.jpg\"></video></div></figure></div>"
         },
         {
-          "id": "dmvzdft4ld8wp",
-          "titulo": "NUEVAS FECHAS COSTA ATLÁNTICA | SERVICIO DE ENTREGAS",
-          "autor": "Marketing",
-          "sucursal": "",
-          "fecha": "2026-11-02",
-          "etiqueta": "",
-          "fijado": false,
-          "confirmar": false,
-          "vence": "",
-          "archivado": false,
-          "archivar": "",
-          "bloques": [
-            {
-              "t": "parrafo",
-              "texto": "50%OFF ENTREGAS A LA COSTA 🚚\nY RETIRO EN DOLORES SIN CARGO. \n\nNuevas fechas: \n📌 19/12  \n\nServicio de entregas integral con flota propia, embalaje cuidado y armado de espacios!"
-            },
-            {
-              "t": "imagen",
-              "src": "assets/_modulos/redes_02_sdue.jpg",
-              "alt": "",
-              "tam": "md"
-            }
-          ],
-          "html": "<div class=\"db\" data-bi=\"0\"><p class=\"m-p\">50%OFF ENTREGAS A LA COSTA 🚚<br>Y RETIRO EN DOLORES SIN CARGO. <br><br>Nuevas fechas: <br>📌 19/12  <br><br>Servicio de entregas integral con flota propia, embalaje cuidado y armado de espacios!</p></div><div class=\"db\" data-bi=\"1\"><figure class=\"m-img tam-md\"><img src=\"assets/_modulos/redes_02_sdue.jpg\" alt=\"\" loading=\"lazy\"></figure></div>"
-        },
-        {
           "id": "dmv9wvduecraj",
           "titulo": "ACTIVAR GARANTÍA | LINK",
           "autor": "Marketing",
@@ -802,7 +776,35 @@ window.MODULES = [
           "html": "<div class=\"db\" data-bi=\"0\"><p class=\"m-p\">Les contamos que agregamos una nueva actualización en la intranet: desde hoy, al entrar van a encontrar en primer lugar una cartelera de novedades, datos importantes, actualizaciones y temas relevantes. <br><br>Lo que cambia es que ahora, además, hay un lugar donde mirar qué hay de nuevo sin tener que entrar módulo por módulo a  revisar.<br>  <br>   ✓ Lo nuevo aparece primero. Cada vez que publiquemos algo, lo vas a ver acá apenas entres.<br>   ✓ Lo importante queda fijado arriba, para que no se pierda entre las publicaciones más nuevas.<br>   ✓ Los módulos de siempre siguen estando. Material descargable, Normas de WhatsApp, el Manual de derivaciones: están todos en Módulos.</p></div>"
         }
       ],
-      "papelera": []
+      "papelera": [
+        {
+          "id": "dmvzdft4ld8wp",
+          "titulo": "NUEVAS FECHAS COSTA ATLÁNTICA | SERVICIO DE ENTREGAS",
+          "autor": "Marketing",
+          "sucursal": "",
+          "fecha": "2026-11-02",
+          "etiqueta": "",
+          "fijado": false,
+          "confirmar": false,
+          "vence": "",
+          "archivado": false,
+          "archivar": "",
+          "bloques": [
+            {
+              "t": "parrafo",
+              "texto": "50%OFF ENTREGAS A LA COSTA 🚚\nY RETIRO EN DOLORES SIN CARGO. \n\nNuevas fechas: \n📌 19/12  \n\nServicio de entregas integral con flota propia, embalaje cuidado y armado de espacios!"
+            },
+            {
+              "t": "imagen",
+              "src": "assets/_modulos/redes_02_sdue.jpg",
+              "alt": "",
+              "tam": "md"
+            }
+          ],
+          "html": "<div class=\"db\" data-bi=\"0\"><p class=\"m-p\">50%OFF ENTREGAS A LA COSTA 🚚<br>Y RETIRO EN DOLORES SIN CARGO. <br><br>Nuevas fechas: <br>📌 19/12  <br><br>Servicio de entregas integral con flota propia, embalaje cuidado y armado de espacios!</p></div><div class=\"db\" data-bi=\"1\"><figure class=\"m-img tam-md\"><img src=\"assets/_modulos/redes_02_sdue.jpg\" alt=\"\" loading=\"lazy\"></figure></div>",
+          "borradoEl": "2026-12-11"
+        }
+      ]
     }
   },
   {
