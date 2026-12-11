@@ -96,7 +96,7 @@ window.MODULES = [
           "bloques": [
             {
               "t": "parrafo",
-              "texto": "50%OFF ENTREGAS A LA COSTA 🚚\nY RETIRO EN DOLORES SIN CARGO. \n\nNuevas fechas: \n📌 28/11 y 19/12  \n\nServicio de entregas integral con flota propia, embalaje cuidado y armado de espacios!"
+              "texto": "50%OFF ENTREGAS A LA COSTA 🚚\nY RETIRO EN DOLORES SIN CARGO. \n\nNuevas fechas: \n📌 19/12  \n\nServicio de entregas integral con flota propia, embalaje cuidado y armado de espacios!"
             },
             {
               "t": "imagen",
@@ -105,7 +105,7 @@ window.MODULES = [
               "tam": "md"
             }
           ],
-          "html": "<div class=\"db\" data-bi=\"0\"><p class=\"m-p\">50%OFF ENTREGAS A LA COSTA 🚚<br>Y RETIRO EN DOLORES SIN CARGO. <br><br>Nuevas fechas: <br>📌 28/11 y 19/12  <br><br>Servicio de entregas integral con flota propia, embalaje cuidado y armado de espacios!</p></div><div class=\"db\" data-bi=\"1\"><figure class=\"m-img tam-md\"><img src=\"assets/_modulos/redes_02_sdue.jpg\" alt=\"\" loading=\"lazy\"></figure></div>"
+          "html": "<div class=\"db\" data-bi=\"0\"><p class=\"m-p\">50%OFF ENTREGAS A LA COSTA 🚚<br>Y RETIRO EN DOLORES SIN CARGO. <br><br>Nuevas fechas: <br>📌 19/12  <br><br>Servicio de entregas integral con flota propia, embalaje cuidado y armado de espacios!</p></div><div class=\"db\" data-bi=\"1\"><figure class=\"m-img tam-md\"><img src=\"assets/_modulos/redes_02_sdue.jpg\" alt=\"\" loading=\"lazy\"></figure></div>"
         },
         {
           "id": "dmv9wvduecraj",
