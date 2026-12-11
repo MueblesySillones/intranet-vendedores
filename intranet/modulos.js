@@ -14,6 +14,32 @@ window.MODULES = [
       "tipo": "cartelera",
       "docs": [
         {
+          "id": "dmxj43v9ew44s",
+          "titulo": "NUEVAS FECHAS COSTA ATLÁNTICA | SERVICIO DE ENTREGAS",
+          "autor": "Marketing",
+          "sucursal": "",
+          "fecha": "2026-12-11",
+          "etiqueta": "",
+          "fijado": false,
+          "confirmar": false,
+          "vence": "",
+          "archivado": false,
+          "archivar": "",
+          "bloques": [
+            {
+              "t": "parrafo",
+              "texto": "50%OFF ENTREGAS A LA COSTA 🚚\nY RETIRO EN DOLORES SIN CARGO.\n\nNuevas fechas:\n📌 12/12 y 19/12\n\nServicio de entregas integral con flota propia, embalaje cuidado y armado de espacios!"
+            },
+            {
+              "t": "imagen",
+              "src": "assets/_modulos/costa_fechas_nuevas_9ayi.jpg",
+              "alt": "",
+              "tam": "md"
+            }
+          ],
+          "html": "<div class=\"db\" data-bi=\"0\"><p class=\"m-p\">50%OFF ENTREGAS A LA COSTA 🚚<br>Y RETIRO EN DOLORES SIN CARGO.<br><br>Nuevas fechas:<br>📌 12/12 y 19/12<br><br>Servicio de entregas integral con flota propia, embalaje cuidado y armado de espacios!</p></div><div class=\"db\" data-bi=\"1\"><figure class=\"m-img tam-md\"><img src=\"assets/_modulos/costa_fechas_nuevas_9ayi.jpg\" alt=\"\" loading=\"lazy\"></figure></div>"
+        },
+        {
           "id": "dmwpape0ujfhf",
           "titulo": "SET ANIVERSARIO MYS",
           "autor": "Marketing",
