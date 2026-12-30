@@ -14,6 +14,32 @@ window.MODULES = [
       "tipo": "cartelera",
       "docs": [
         {
+          "id": "dmya967tqd4ae",
+          "titulo": "PROMOS BANCARIAS ACTUALIZADAS",
+          "autor": "Marketing",
+          "sucursal": "",
+          "fecha": "2026-12-30",
+          "etiqueta": "promo",
+          "fijado": false,
+          "confirmar": false,
+          "vence": "",
+          "archivado": false,
+          "archivar": "",
+          "bloques": [
+            {
+              "t": "parrafo",
+              "texto": "30/12/26."
+            },
+            {
+              "t": "imagen",
+              "src": "assets/_modulos/promos_bancarias_nueva_diciembre_d4xr.jpg",
+              "alt": "",
+              "tam": "md"
+            }
+          ],
+          "html": "<div class=\"db\" data-bi=\"0\"><p class=\"m-p\">30/12/26.</p></div><div class=\"db\" data-bi=\"1\"><figure class=\"m-img tam-md\"><img src=\"assets/_modulos/promos_bancarias_nueva_diciembre_d4xr.jpg\" alt=\"\" loading=\"lazy\"></figure></div>"
+        },
+        {
           "id": "dmxj43v9ew44s",
           "titulo": "NUEVAS FECHAS COSTA ATLÁNTICA | SERVICIO DE ENTREGAS",
           "autor": "Marketing",
