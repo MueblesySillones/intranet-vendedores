@@ -14,6 +14,32 @@ window.MODULES = [
       "tipo": "cartelera",
       "docs": [
         {
+          "id": "dmya9d38ueyki",
+          "titulo": "50%OFF ENTREGAS SANTA FE 📍📍📍",
+          "autor": "Marketing",
+          "sucursal": "",
+          "fecha": "2026-12-30",
+          "etiqueta": "",
+          "fijado": false,
+          "confirmar": false,
+          "vence": "",
+          "archivado": false,
+          "archivar": "",
+          "bloques": [
+            {
+              "t": "parrafo",
+              "texto": "FECHA PROGRAMADA 11 de enero 2027."
+            },
+            {
+              "t": "imagen",
+              "src": "assets/_modulos/envios_santa_fe_845c.jpg",
+              "alt": "",
+              "tam": "md"
+            }
+          ],
+          "html": "<div class=\"db\" data-bi=\"0\"><p class=\"m-p\">FECHA PROGRAMADA 11 de enero 2027.</p></div><div class=\"db\" data-bi=\"1\"><figure class=\"m-img tam-md\"><img src=\"assets/_modulos/envios_santa_fe_845c.jpg\" alt=\"\" loading=\"lazy\"></figure></div>"
+        },
+        {
           "id": "dmya967tqd4ae",
           "titulo": "PROMOS BANCARIAS ACTUALIZADAS",
           "autor": "Marketing",
